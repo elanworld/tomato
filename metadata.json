@@ -1,0 +1,6 @@
+{
+  "name": "节律工作台",
+  "description": "专注计时、任务队列与实时合成环境音工作台",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
