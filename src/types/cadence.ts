@@ -2,7 +2,11 @@ export type TimerMode = 'focus' | 'shortBreak' | 'longBreak';
 
 export type NavSection = 'timer' | 'tasks' | 'history';
 
+export type ThemeMode = 'light' | 'dark';
+
 export type SoundChannelId = 'rain' | 'wind' | 'brown' | 'crackle';
+
+export type SoundPresetId = 'rain-study' | 'deep-shield' | 'forest' | 'mute-all';
 
 export interface SoundChannelState {
   id: SoundChannelId;
@@ -35,4 +39,16 @@ export interface TimerDurations {
   focus: number;
   shortBreak: number;
   longBreak: number;
+}
+
+export interface DailySummary {
+  minutes: number;
+  rounds: number;
+  pendingCount: number;
+}
+
+export interface CreateTaskPayload {
+  title: string;
+  category: string;
+  estimatedRounds: number;
 }
